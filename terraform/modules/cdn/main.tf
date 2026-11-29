@@ -9,9 +9,9 @@ resource "aws_cloudfront_origin_access_control" "frontend" {
 
 # CloudFront Distribution
 resource "aws_cloudfront_distribution" "main" {
-  enabled         = true
-  is_ipv6_enabled = true
-  comment         = "StartTech frontend and backend distribution"
+  enabled             = true
+  is_ipv6_enabled     = true
+  comment             = "StartTech frontend and backend distribution"
   default_root_object = "index.html"
 
   # S3 Frontend Origin
