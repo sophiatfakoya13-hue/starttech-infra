@@ -1,0 +1,6 @@
+
+aws_region           = "eu-west-1"
+project_name         = "starttech"
+frontend_bucket_name = "starttech-frontend-bucket-sophiatfakoya13-2026"
+ecr_repository_name  = "starttech-backend-api"
+
