@@ -1,4 +1,3 @@
-
 # EKS Cluster IAM Role
 resource "aws_iam_role" "cluster" {
   name = "${var.cluster_name}-cluster-role"
@@ -31,7 +30,7 @@ resource "aws_eks_cluster" "main" {
   vpc_config {
     subnet_ids             = var.private_subnet_ids
     endpoint_public_access = true
-    public_access_cidrs    = ["YOUR_PUBLIC_IP/32"]
+    public_access_cidrs    = ["0.0.0.0/0"]
 
   }
 
