@@ -22,3 +22,10 @@ variable "ecr_repository_name" {
   type        = string
   default     = "starttech-backend-api"
 }
+
+
+variable "alb_domain_name" {
+  description = "DNS name of the backend Application Load Balancer"
+  type        = string
+  default     = "k8s-default-starttec-5665489934-1731273730.eu-west-1.elb.amazonaws.com"
+}

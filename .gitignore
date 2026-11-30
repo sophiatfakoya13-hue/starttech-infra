@@ -21,4 +21,4 @@ override.tf.json
 .env.*
 
 # macOS
-.DS_Store
+.DS_Storetfplan

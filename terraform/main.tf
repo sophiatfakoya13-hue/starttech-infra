@@ -62,3 +62,13 @@ module "database" {
   eks_security_group_id = module.eks.worker_security_group_id
 }
 
+
+# CloudFront CDN Module
+module "cdn" {
+  source = "./modules/cdn"
+
+  project_name                = var.project_name
+  frontend_bucket_name        = module.storage.frontend_bucket_name
+  frontend_bucket_domain_name = module.storage.frontend_bucket_regional_domain_name
+  alb_domain_name             = var.alb_domain_name
+}
